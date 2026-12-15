@@ -6,7 +6,7 @@ Dashboard interativo para explorar salários anuais (em USD) de profissionais da
 
  **Passo a passo das aulas:** [notebooks/Alura_aula_Python_organizado.ipynb](notebooks/Alura_aula_Python_organizado.ipynb)
 
-![Dashboard de salários na área de dados](docs/dashboard.png)
+![Dashboard de salários na área de dados](Docs/dashboard.png)
 
 ##  Objetivo
 

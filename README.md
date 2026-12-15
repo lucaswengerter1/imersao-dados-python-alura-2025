@@ -2,6 +2,10 @@
 
 Dashboard interativo para explorar salários anuais (em USD) de profissionais da área de dados, construído em Python com **Streamlit**, **Pandas** e **Plotly**. Projeto desenvolvido durante a **Imersão Dados com Python da Alura (2025)**.
 
+ **Acesse o dashboard online:** [imersao-dados-python-alura-2025-lucasw1.streamlit.app](https://imersao-dados-python-alura-2025-lucasw1.streamlit.app/)
+
+ **Passo a passo das aulas:** [notebooks/Alura_aula_Python_organizado.ipynb](notebooks/Alura_aula_Python_organizado.ipynb)
+
 <!-- Adicione aqui um print do dashboard:
 ![Dashboard](docs/dashboard.png)
 -->
@@ -33,13 +37,15 @@ Responder, de forma visual e interativa, perguntas como:
 
 **Tabela detalhada:** exibe os registros que correspondem aos filtros aplicados.
 
-## 🗂️ Estrutura do repositório
+##  Estrutura do repositório
 
 ```
 .
 ├── app.py                    # Aplicação Streamlit (filtros, métricas e gráficos)
 ├── dados-imersao-final.csv   # Base de dados salariais utilizada na imersão
 ├── requirements.txt          # Dependências do projeto
+├── notebooks/
+│   └── Alura_aula_Python_organizado.ipynb   # Passo a passo das aulas 1 a 3
 └── README.md
 ```
 
@@ -47,9 +53,7 @@ Responder, de forma visual e interativa, perguntas como:
 
 A base contém, entre outras, as colunas usadas pelo dashboard: `ano`, `senioridade`, `contrato`, `tamanho_empresa`, `cargo`, `usd` (salário anual em dólares), `remoto` e `residencia_iso3` (código ISO do país de residência).
 
-Os dados foram fornecidos pela Alura para a Imersão Dados com Python. <!-- Confirme/complete: origem original dos dados, se souber. -->
-
-> Observação: atualmente o `app.py` lê o CSV por uma URL pública (`raw.githubusercontent.com`). Uma cópia do arquivo está neste repositório (`dados-imersao-final.csv`).
+Os dados partem do arquivo `salaries.csv`, disponibilizado pela Alura para a Imersão Dados com Python (repositório `guilhermeonrails/data-jobs`). Nas aulas 1 a 3 (veja o [notebook](notebooks/Alura_aula_Python_organizado.ipynb)), a base foi tratada: colunas renomeadas, categorias traduzidas, valores nulos removidos, tipos ajustados e código de país convertido para ISO-3. O resultado final é o `dados-imersao-final.csv`, usado pelo dashboard.
 
 ##  Tecnologias
 
@@ -98,7 +102,13 @@ Os dados foram fornecidos pela Alura para a Imersão Dados com Python. <!-- Conf
 
 - Adicionar a mediana salarial aos indicadores.
 - Incluir análise por país além de *Data Scientist*.
-- Publicar o dashboard online (Streamlit Community Cloud).
+
+##  Como o projeto se encaixa na imersão
+
+| Aula | Conteúdo |
+|---|---|
+| 1 a 3 | Análise, limpeza e visualização dos dados (notebook) |
+| 4 | Dashboard interativo em Streamlit, publicado online (`app.py`) |
 
 ##  Créditos
 

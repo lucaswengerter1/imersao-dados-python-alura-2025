@@ -4,7 +4,7 @@ Dashboard interativo para explorar salários anuais (em USD) de profissionais da
 
  **Acesse o dashboard online:** [imersao-dados-python-alura-2025-lucasw1.streamlit.app](https://imersao-dados-python-alura-2025-lucasw1.streamlit.app/)
 
- **Passo a passo das aulas:** [notebooks/Alura_aula_Python_organizado.ipynb](notebooks/Alura_aula_Python_organizado.ipynb)
+ **Passo a passo das aulas:** [notebooks/Alura_aula_Python_organizado.ipynb](Notebooks/Alura_aula_Python_organizado.ipynb)
 
 ![Dashboard de salários na área de dados](Docs/dashboard.png)
 
